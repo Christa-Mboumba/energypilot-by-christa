@@ -4,7 +4,7 @@
 
 Professionnelle de la performance énergétique des bâtiments, je m'appuie sur trois années d'expérience en suivi énergétique multisite, notamment sur des portefeuilles d'environ 95 à 96 établissements. Mon travail associe la fiabilisation des données de consommation, l'analyse des écarts, le suivi des indicateurs de performance et l'identification d'actions d'amélioration.
 
-J'ai travaillé sur le suivi des consommations d'électricité, d'eau et de gaz, la qualité des données de comptage, les tableaux de bord, les budgets énergétiques et la coordination avec les équipes opérationnelles. J'utilise notamment **Excel, Power BI et Deepki**.
+J'ai travaillé sur le suivi des consommations d'électricité, d'eau et de gaz, la qualité des données de comptage, les tableaux de bord, les budgets énergétiques et la coordination avec les équipes opérationnelles. J'utilise notamment **Excel, et Deepki**.
 
 Je développe également des projets numériques pour rendre le pilotage énergétique plus lisible et opérationnel.
 
