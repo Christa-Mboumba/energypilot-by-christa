@@ -1,38 +1,31 @@
 # Christa Mboumba Kondo
 
-**Performance énergétique des bâtiments | Energy Management | Data & outils numériques**
+**RSE & transition écologique | Performance énergétique et environnementale | Energy Management | Data & projets durables**
 
-Professionnelle de la performance énergétique des bâtiments, je m'appuie sur trois années d'expérience en suivi énergétique multisite, notamment sur des portefeuilles d'environ 95 à 96 établissements. Mon travail associe la fiabilisation des données de consommation, l'analyse des écarts, le suivi des indicateurs de performance et l'identification d'actions d'amélioration.
+Professionnelle de la transition écologique, de la responsabilité sociétale des entreprises (RSE) et de la performance énergétique des bâtiments, je dispose de **trois années d'expérience** dans le suivi environnemental et énergétique d'organisations et de patrimoines immobiliers multisites.
 
-J'ai travaillé sur le suivi des consommations d'électricité, d'eau et de gaz, la qualité des données de comptage, les tableaux de bord, les budgets énergétiques et la coordination avec les équipes opérationnelles. J'utilise notamment **Excel, et Deepki**.
-
-Je développe également des projets numériques pour rendre le pilotage énergétique plus lisible et opérationnel.
-
-## Projet phare : EnergyPilot by Christa
-
-[Découvrir le site](https://energypilot-by-christa.netlify.app)
-
-EnergyPilot est un **prototype personnel** de plateforme de pilotage énergétique des bâtiments : suivi des consommations, indicateurs, comparaison N-1, qualité des données, alertes et plans d'action.
-
-- **Démonstrateur :** données fictives, sans lien officiel avec une collectivité ou un ancien employeur
-- **État :** prototype de démonstration, non destiné à l'exploitation de données réelles
-- **Ambition :** passer d'une visualisation des consommations à un cycle complet de décision et de suivi des actions
+Mes expériences chez **Pierre & Vacances** et **OPCO EP** m'ont permis de relier les enjeux de stratégie environnementale aux réalités opérationnelles : qualité des données, suivi des consommations, indicateurs de performance, budgets énergétiques, réduction des impacts et mobilisation des équipes.
 
 ## Domaines d'expertise
 
-- Gestion énergétique multisite et performance des bâtiments
-- Fiabilisation, contrôle et analyse des données de consommation
-- Suivi des compteurs, PDL, factures et indicateurs
-- Tableaux de bord, reporting et suivi budgétaire
-- Identification et suivi d'actions d'efficacité énergétique
-- Conception fonctionnelle d'outils numériques métier
+- **RSE et transition écologique :** sensibilisation aux écogestes, mobilisation des équipes, contribution aux démarches de réduction des impacts environnementaux et reporting
+- **Performance environnementale :** suivi des consommations d'énergie et d'eau, indicateurs d'intensité, analyse des émissions de carbone et plans de progrès
+- **Energy Management :** pilotage multisite, analyse des écarts, compteurs et PDL, factures, suivi budgétaire et identification d'actions d'efficacité énergétique
+- **Données et outils :** fiabilisation et contrôle de qualité des données, tableaux de bord et reporting avec Excel, Power BI et Deepki
+- **Réglementation et amélioration continue :** contribution aux démarches liées au Décret tertiaire, à l'ISO 50001 et aux labels environnementaux
 
-## Portfolio
+## Projet 01 - EnergyPilot by Christa
 
-**Projet 01 :** [EnergyPilot by Christa](https://energypilot-by-christa.netlify.app)
+[Découvrir EnergyPilot](https://energypilot-by-christa.netlify.app)
 
-**Projet 02 :** à venir
+**EnergyPilot by Christa** est un prototype personnel de plateforme de pilotage énergétique des bâtiments. Il illustre une approche fondée sur quatre étapes : **fiabiliser les données, comprendre les écarts, agir et suivre les résultats**.
+
+Le démonstrateur présente le suivi des consommations, les comparaisons temporelles, les indicateurs, les alertes et un plan d'action. Il utilise des **données fictives** et ne constitue pas un logiciel de production.
+
+## Projet 02
+
+À venir.
 
 ---
 
-*Ce profil présente des expériences professionnelles et des projets personnels distincts. EnergyPilot est un projet indépendant et utilise des données fictives.*
+*EnergyPilot est un projet indépendant. Il ne représente ni Pierre & Vacances, ni OPCO EP, ni une collectivité territoriale.*
